@@ -1,0 +1,48 @@
+---
+
+title: "My First Quarto Document"
+author: "Your Name"
+format: 
+    pdf:
+        embed-resources: true
+---
+
+
+---
+
+
+title: "My First Quarto Document"
+author: "Your Name"
+format: pdf
+---
+
+
+
+
+
+
+
+
+# Section 1
+
+Hello
+
+
+# Section 2
+
+World
+
+
+```{python}
+#|echo:false
+print(2+2)
+```
+
+
+```{python}
+3*3
+for num in [1,2,3]:
+    print(num)
+
+4*4
+```
